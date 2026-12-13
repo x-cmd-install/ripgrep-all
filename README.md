@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,966 · **Forks**: 229 · **Open issues**: 228 · **Contributors**: 34
+- **Stars**: 9,967 · **Forks**: 229 · **Open issues**: 228 · **Contributors**: 34
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-13 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 90d | 2026-09-13 | 0 | 2 | 13 | 0 | 1 | 5 |
-| last180d | 2026-06-15 | 0 | 2 | 13 | 1 | 1 | 5 |
-| 360d | 2025-12-17 | 0 | 4 | 13 | 2 | 10 | 8 |
-| last720d | 2024-12-22 | 3 | 12 | 16 | 11 | 26 | 43 |
+| 30d | 2026-11-13 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last60d | 2026-10-14 | 0 | 0 | 1 | 0 | 1 | 0 |
+| 90d | 2026-09-14 | 0 | 2 | 13 | 0 | 1 | 0 |
+| last180d | 2026-06-16 | 0 | 2 | 13 | 1 | 1 | 5 |
+| 360d | 2025-12-18 | 0 | 4 | 13 | 2 | 10 | 8 |
+| last720d | 2024-12-23 | 3 | 12 | 16 | 11 | 26 | 43 |
 
 ## Release assets
 
@@ -74,20 +74,6 @@ Lowest-scoring checks:
 | [ripgrep_all-v0.10.10-x86_64-apple-darwin.tar.gz](https://github.com/phiresky/ripgrep-all/releases/download/v0.10.10/ripgrep_all-v0.10.10-x86_64-apple-darwin.tar.gz) | 7.3 MiB | `native/darwin/x64` |
 | [ripgrep_all-v0.10.10-x86_64-unknown-linux-musl.tar.gz](https://github.com/phiresky/ripgrep-all/releases/download/v0.10.10/ripgrep_all-v0.10.10-x86_64-unknown-linux-musl.tar.gz) | 8.0 MiB | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **47** distros on [repology.org](https://repology.org/project/ripgrep-all). **38** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.10.10` | ✅ latest |
-| Debian 14 | `0.10.10` | ✅ latest |
-| Ubuntu 26.04 LTS | `0.10.10` | ✅ latest |
-| Arch | `0.10.10` | ✅ latest |
-| Homebrew | `0.10.10` | ✅ latest |
-| Nix unstable | `0.10.10` | ✅ latest |
-| Void | `0.10.10` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for ripgrep-all lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ripgrep-all` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -97,4 +83,4 @@ Install metadata for ripgrep-all lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:00:05Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:34:48Z._
