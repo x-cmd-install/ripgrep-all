@@ -43,25 +43,36 @@ Lowest-scoring checks:
 
 - **Latest**: `v0.10.10` (2025-11-09)
 - **Last commit**: 2026-09-17
+- **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 9,969 · **Forks**: 230 · **Open issues**: 228 · **Contributors**: 34
+- **Stars**: 9,970 · **Forks**: 231 · **Open issues**: 228 · **Contributors**: 34
 
 ## Totals (cumulative)
 
-- **Releases**: 12 · **Merged PRs**: 59 · **Open PRs**: 20 · **Closed issues**: 164 · **Open issues**: 64 · **Commits**: 469
+- **Releases**: 12 · **Merged PRs**: 59 · **Open PRs**: 21 · **Closed issues**: 164 · **Open issues**: 64 · **Commits**: 469
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 0 | 2 | 0 | 1 | 0 |
-| last60d | 2026-10-20 | 0 | 0 | 2 | 0 | 1 | 0 |
-| 90d | 2026-09-20 | 0 | 0 | 14 | 0 | 1 | 0 |
-| last180d | 2026-06-22 | 0 | 2 | 14 | 1 | 1 | 5 |
-| 360d | 2025-12-24 | 0 | 4 | 14 | 2 | 9 | 8 |
-| last720d | 2024-12-29 | 3 | 12 | 17 | 11 | 26 | 43 |
+| 30d | 2026-11-20 | 0 | 0 | 3 | 0 | 1 | 0 |
+| last60d | 2026-10-21 | 0 | 0 | 3 | 0 | 1 | 0 |
+| 90d | 2026-09-21 | 0 | 0 | 13 | 0 | 1 | 0 |
+| last180d | 2026-06-23 | 0 | 2 | 15 | 1 | 1 | 5 |
+| 360d | 2025-12-25 | 0 | 4 | 15 | 2 | 9 | 8 |
+| last720d | 2024-12-30 | 3 | 12 | 18 | 11 | 26 | 43 |
+
+## Release assets
+
+| Asset | Size | Target |
+|-------|-----:|--------|
+| [ripgrep_all-v0.10.10-aarch64-apple-darwin.tar.gz](https://github.com/phiresky/ripgrep-all/releases/download/v0.10.10/ripgrep_all-v0.10.10-aarch64-apple-darwin.tar.gz) | 6.7 MiB | `native/darwin/arm64` |
+| [ripgrep_all-v0.10.10-aarch64-unknown-linux-gnu.tar.gz](https://github.com/phiresky/ripgrep-all/releases/download/v0.10.10/ripgrep_all-v0.10.10-aarch64-unknown-linux-gnu.tar.gz) | 6.9 MiB | `native/linux/arm64/glibc` |
+| [ripgrep_all-v0.10.10-arm-unknown-linux-gnueabihf.tar.gz](https://github.com/phiresky/ripgrep-all/releases/download/v0.10.10/ripgrep_all-v0.10.10-arm-unknown-linux-gnueabihf.tar.gz) | 6.8 MiB | `native/linux/arm/glibc` |
+| [ripgrep_all-v0.10.10-x86_64-apple-darwin.tar.gz](https://github.com/phiresky/ripgrep-all/releases/download/v0.10.10/ripgrep_all-v0.10.10-x86_64-apple-darwin.tar.gz) | 7.3 MiB | `native/darwin/x64` |
+| [ripgrep_all-v0.10.10-x86_64-unknown-linux-musl.tar.gz](https://github.com/phiresky/ripgrep-all/releases/download/v0.10.10/ripgrep_all-v0.10.10-x86_64-unknown-linux-musl.tar.gz) | 8.0 MiB | `native/linux/x64/musl` |
 
 ## Improve this data
 
@@ -72,4 +83,4 @@ Install metadata for ripgrep-all lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:08:55Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:58:17Z._
