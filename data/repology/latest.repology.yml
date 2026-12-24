@@ -243,6 +243,18 @@
     - Unicode-DFS-2016
   categories:
     - sys-apps
+- repo: nix_stable_26_05
+  srcname: ripgrep-all
+  visiblename: ripgrep-all
+  version: 0.10.10
+  origversion: null
+  status: newest
+  summary: Ripgrep, but also search in PDFs, E-Books, Office documents, zip, tar.gz, and more
+  maintainers:
+    - francesco@zanini.me
+    - maximilian@mbosch.me
+  licenses:
+    - AGPL-3.0-or-later
 - repo: liguros_develop
   srcname: sys-apps/ripgrep-all
   visiblename: sys-apps/ripgrep-all
@@ -393,18 +405,6 @@
   licenses:
     - AGPL-3.0-or-later
 - repo: nix_stable_25_11
-  srcname: ripgrep-all
-  visiblename: ripgrep-all
-  version: 0.10.10
-  origversion: null
-  status: newest
-  summary: Ripgrep, but also search in PDFs, E-Books, Office documents, zip, tar.gz, and more
-  maintainers:
-    - francesco@zanini.me
-    - maximilian@mbosch.me
-  licenses:
-    - AGPL-3.0-or-later
-- repo: nix_stable_26_05
   srcname: ripgrep-all
   visiblename: ripgrep-all
   version: 0.10.10
@@ -586,6 +586,18 @@
     - werdahias@debian.org
   categories:
     - universe/utils
+- repo: vaur
+  srcname: ripgrep-all-git
+  binname: ripgrep-all-git
+  visiblename: ripgrep-all-git
+  version: 0.10.10.462.g0f10fb9
+  origversion: 0.10.10.462.g0f10fb9-1
+  status: rolling
+  summary: 'rga: ripgrep, but also search in PDFs, E-Books, Office documents, zip, tar.gz, etc.'
+  maintainers:
+    - wcasanova@aur
+  licenses:
+    - AGPL3
 - repo: void_x86_64
   subrepo: x86_64
   srcname: ripgrep-all
@@ -599,10 +611,3 @@
     - joel@beckmeyer.us
   licenses:
     - AGPL-3.0-or-later
-- repo: wikidata
-  srcname: Q137909989
-  visiblename: ripgrep-all
-  version: 0.10.10
-  origversion: null
-  status: newest
-  summary: Wrapper around ripgrep that adds multiple rich file types [0.9.6]
