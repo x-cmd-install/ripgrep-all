@@ -26,13 +26,13 @@ Total: **3,761** lines of code across **34** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **3.3 / 10**
+Overall score: **2.8 / 10**
 
 Lowest-scoring checks:
 
 - **Code-Review** (4/10) — Found 6/15 approved changesets -- score normalized to 4
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
 
@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 9,987 · **Forks**: 233 · **Open issues**: 228 · **Contributors**: 34
+- **Stars**: 9,995 · **Forks**: 234 · **Open issues**: 228 · **Contributors**: 34
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last60d | 2026-11-01 | 0 | 0 | 3 | 0 | 1 | 0 |
-| 90d | 2026-10-02 | 0 | 0 | 4 | 0 | 1 | 0 |
-| last180d | 2026-07-04 | 0 | 2 | 15 | 1 | 1 | 5 |
-| 360d | 2026-01-05 | 0 | 4 | 15 | 2 | 9 | 8 |
-| last720d | 2025-01-10 | 3 | 12 | 18 | 11 | 25 | 43 |
+| 30d | 2026-12-02 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last60d | 2026-11-02 | 0 | 0 | 3 | 0 | 1 | 0 |
+| 90d | 2026-10-03 | 0 | 0 | 4 | 0 | 1 | 0 |
+| last180d | 2026-07-05 | 0 | 2 | 15 | 1 | 1 | 5 |
+| 360d | 2026-01-06 | 0 | 4 | 15 | 2 | 9 | 8 |
+| last720d | 2025-01-11 | 3 | 12 | 18 | 11 | 25 | 43 |
 
 ## Release assets
 
@@ -74,20 +74,6 @@ Lowest-scoring checks:
 | [ripgrep_all-v0.10.10-x86_64-apple-darwin.tar.gz](https://github.com/phiresky/ripgrep-all/releases/download/v0.10.10/ripgrep_all-v0.10.10-x86_64-apple-darwin.tar.gz) | 7.3 MiB | `native/darwin/x64` |
 | [ripgrep_all-v0.10.10-x86_64-unknown-linux-musl.tar.gz](https://github.com/phiresky/ripgrep-all/releases/download/v0.10.10/ripgrep_all-v0.10.10-x86_64-unknown-linux-musl.tar.gz) | 8.0 MiB | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **46** distros on [repology.org](https://repology.org/project/ripgrep-all). **36** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.10.10` | ✅ latest |
-| Debian 14 | `0.10.10` | ✅ latest |
-| Ubuntu 26.04 LTS | `0.10.10` | ✅ latest |
-| Arch | `0.10.10` | ✅ latest |
-| Homebrew | `0.10.10` | ✅ latest |
-| Nix unstable | `0.10.10` | ✅ latest |
-| Void | `0.10.10` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for ripgrep-all lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ripgrep-all` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -97,4 +83,4 @@ Install metadata for ripgrep-all lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:17:12Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:50:52Z._
